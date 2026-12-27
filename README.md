@@ -1,7 +1,15 @@
-## HI HI HI ^_^
+## [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=RED%2336BCF7&lines=HI+HI+HI^_^)](https://git.io/typing-svg)
 
-IRL YATTA BTW | im SO LAZYY
+   IRL YATTA BTW        |          im SO LAZYY
+
+
  
  
  
- ![GIIRL](https://i.pinimg.com/736x/c8/bb/15/c8bb15eb6dd3156d64d2b568e702d10d.jpg)
+ 
+ 
+ 
+ 
+ 
+ 
+ ![GIIRL](https://i.pinimg.com/736x/65/6f/0b/656f0b0971de6a6b9289107b9bca41ff.jpg)
