@@ -3,7 +3,7 @@
 ## [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=RED%2336BCF7&lines=HI+HI+HI^_^)](https://git.io/typing-svg)
          ꒰♡꒱ℳITSIE / ℳEAT ᵎ!ᵎ
      ISFP⸝⸝ PANSEXUAL ⸝⸝ DNI:BASE
-IRL YATTA BTW    ⁞    im SO LAZYY៹
+    IRL YATTA BTW    ⁞    im SO LAZYY៹
 
 ## [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=BLUE%2336BCF7&lines=UR+SUPER+SUPER+CUTE!!)](https://git.io/typing-svg)
    
